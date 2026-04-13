@@ -3,6 +3,7 @@
 A modern and clean landing page for a creative agency built using HTML and CSS.
 
 ## 🚀 Live Demo
+https://afayad323-lgtm.github.io/critiavio-agency/
 
 
 
